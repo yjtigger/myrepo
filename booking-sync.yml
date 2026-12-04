@@ -1,0 +1,4 @@
+# owlsg.com booking sync job
+service_url: https://api.owlsg.com/v1/bookings
+aws_region: ap-southeast-1
+aws_access_key_id: AKIAQ7MZ4KD2XN8RTW5H
